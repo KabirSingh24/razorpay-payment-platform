@@ -47,6 +47,14 @@ The exact flow depends on the payment method and the integration being developed
 
 ## Core Engineering Areas
 
+## System Design & Architecture
+
+### Database Entity Relationship Diagram
+
+The database design models the core payment domain, including merchants, orders, payments, refunds, card tokens, webhook events and settlements.
+
+![Database ERD](docs/images/database-erd.png)
+
 ### 1. Merchant Management
 
 - Merchant authentication and management.
@@ -210,3 +218,14 @@ This repository is actively evolving. I will keep documenting the engineering de
 ---
 
 **Built with curiosity. Improved through implementation. Focused on understanding real-world systems.**
+
+## Copyright
+
+Copyright (c) 2026 Kabir Singh.
+
+All rights reserved.
+
+This repository is publicly available for portfolio
+and educational review. No permission is granted to
+reuse, distribute, or modify this code without
+written permission.
