@@ -1,0 +1,42 @@
+package com.prod_backend.razorpay.common.entity;
+
+
+import jakarta.persistence.Embeddable;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.*;
+
+@Embeddable
+@Getter
+@AllArgsConstructor
+@NoArgsConstructor
+@EqualsAndHashCode
+public class Money {
+
+    private int amountUnits;
+
+    private String currency;
+
+    public static Money of(int amountUnits, String currency){
+        return new Money(amountUnits,currency);
+    }
+
+    public static Money inr(int amountUnits, String currency){
+        return new Money(amountUnits,"INR");
+    }
+
+    public Money add(Money other){
+        if(!this.currency.equals(other.currency)){
+            throw new IllegalArgumentException("cannot add money with different currencies");
+        }
+        return new Money(this.amountUnits + other.amountUnits,this.currency);
+    }
+
+    public Money subtract(Money other){
+        if(!this.currency.equals(other.currency)){
+            throw new IllegalArgumentException("cannot add money with different currencies");
+        }
+        return new Money(this.amountUnits - other.amountUnits,this.currency);
+    }
+
+}
