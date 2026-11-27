@@ -53,7 +53,7 @@ The exact flow depends on the payment method and the integration being developed
 
 The database design models the core payment domain, including merchants, orders, payments, refunds, card tokens, webhook events and settlements.
 
-![Database ERD](docs/images/database-erd.svg)
+![Database ERD](docs/images/mermaid-diagram-2026-11-27-173635.png)
 
 ### 1. Merchant Management
 
